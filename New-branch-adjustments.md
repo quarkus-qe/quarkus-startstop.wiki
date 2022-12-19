@@ -2,17 +2,18 @@
 
 ## POM
 
-In parent POM, adjust Quarkus version:
+In the root POM, adjust Quarkus version:
 ```xml
-...
-    <groupId>io.quarkus.ts.startstop</groupId>
-    <artifactId>parent</artifactId>
-...
     <properties>
         <quarkus.version>1.13.3.Final</quarkus.version>
         ...
     </properties>
-...
 ```
-References:
-- [pom.xml](https://github.com/quarkus-qe/quarkus-startstop/blob/main/pom.xml)
+
+## code.quarkus testing
+ - Use code.quarkus.redhat.com for CI runs
+   - example PR: https://github.com/quarkus-qe/quarkus-startstop/pull/218
+ - Remove repositories and pluginRepositories from pom.xml
+   - https://github.com/quarkus-qe/quarkus-startstop/pull/234 should handle that for the future branches
+ - Run site checks and download applications from stream relevant for the branch
+   - example PR: https://github.com/quarkus-qe/quarkus-startstop/pull/241
