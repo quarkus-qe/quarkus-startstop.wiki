@@ -1,5 +1,3 @@
-# New branch - needed adjustments and things to look out for
-
 ## POM
 
 In the root POM, adjust Quarkus version:
